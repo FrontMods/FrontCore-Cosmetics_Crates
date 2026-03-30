@@ -1,0 +1,13 @@
+{
+  "global": {
+    "digital_red": {
+      "width": 320,
+      "height": 320
+    }
+  },
+  "guns": {
+    "bf:gun_stg44": [
+      "digital_red"
+    ]
+  }
+}

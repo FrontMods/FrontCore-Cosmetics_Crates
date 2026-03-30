@@ -1,0 +1,90 @@
+{
+  "bf:gun_bazooka": {
+    "desert_wrap": {
+      "texture": "frontcorecosmetics:textures/item/custom/gun_bazooka.png",
+      "rarity": "IRON"
+    }
+  },
+  "bf:gun_breda_safat": {
+    "unicorno": {
+      "texture": "frontcorecosmetics:textures/item/custom/gun_breda_safat_unicorno.png",
+      "rarity": "GOLD"
+    }
+  },
+  "bf:gun_browning_a5": {
+    "old Timer": {
+      "texture": "frontcorecosmetics:textures/item/custom/gun_browning_a5_oldtimer.png",
+      "rarity": "IRON"
+    }
+  },
+  "bf:gun_colt": {
+    "overheat": {
+      "texture": "frontcorecosmetics:textures/item/custom/gun_colt_overheat.png",
+      "rarity": "GOLD"
+    }
+  },
+  "bf:gun_de_lisle_carbine": {
+    "grapevine": {
+      "texture": "frontcorecosmetics:textures/item/custom/gun_de_lisle_carbine_grape.png",
+      "rarity": "LAPIS"
+    },
+    "golden_grapevine": {
+      "texture": "frontcorecosmetics:textures/item/custom/gun_de_lisle_carbine_grapegold.png",
+      "rarity": "GOLD"
+    }
+  },
+  "bf:gun_fn_model_1910": {
+    "black_death": {
+      "texture": "frontcorecosmetics:textures/item/custom/gun_fn_model_1910_black_death.png",
+      "rarity": "GOLD"
+    }
+  },
+  "bf:gun_kbk_wz_29": {
+    "violet_weave": {
+      "texture": "frontcorecosmetics:textures/item/custom/gun_kbk_wz_29.png",
+      "rarity": "LAPIS"
+    }
+  },
+  "bf:gun_lee_enfield_mk1": {
+    "sea_dog": {
+      "texture": "frontcorecosmetics:textures/item/custom/gun_lee_enfield_mk1_seadog.png",
+      "rarity": "GOLD"
+    }
+  },
+  "bf:gun_lewisgun": {
+    "grapevine": {
+      "texture": "frontcorecosmetics:textures/item/custom/gun_lewisgun_grapevine.png",
+      "rarity": "GOLD"
+    }
+  },
+  "bf:gun_mauser_c96": {
+    "crimson_death": {
+      "texture": "frontcorecosmetics:textures/item/custom/gun_mauser_c96_black_death_red.png",
+      "rarity": "DIAMOND"
+    }
+  },
+  "bf:gun_mauser_m712": {
+    "black_death": {
+      "texture": "frontcorecosmetics:textures/item/custom/gun_mauser_m712_black_death.png",
+      "rarity": "GOLD"
+    }
+  },
+  "bf:gun_type18_shotgun": {
+    "jade": {
+      "texture": "/textures/item/custom/gun_type18_shotgun_jade.png",
+      "rarity": "GOLD"
+    }
+  },
+  "bf:gun_walther_p38": {
+    "moonlit": {
+      "texture": "frontcorecosmetics:textures/item/custom/gun_p38_mond.png",
+      "rarity": "LAPIS"
+    }
+  },
+  "bf:gun_winchester_1895": {
+    "old_timer": {
+      "texture": "frontcorecosmetics:textures/item/custom/gun_winchester_1895_oldtimer.png",
+      "rarity": "IRON"
+    }
+  }
+}
