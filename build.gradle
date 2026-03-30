@@ -12,6 +12,12 @@ repositories {
     mavenLocal()
 }
 
+def frontCoreApiJar = fileTree("../mercfrontcore/build/libs").matching {
+    include "FrontCore-*.jar"
+    exclude "FrontCore-*-dev-shadow.jar"
+    exclude "FrontCore-*-release.jar"
+}.files.sort { left, right -> left.name <=> right.name }.find { true }
+
 base {
     archivesName = "FrontCore-Cosmetics"
 }
@@ -96,6 +102,13 @@ sourceSets.main.resources { srcDir 'src/generated/resources' }
 
 
 dependencies {
+    if (frontCoreApiJar != null && frontCoreApiJar.exists()) {
+        compileOnly files(frontCoreApiJar)
+        runtimeOnly files(frontCoreApiJar)
+    } else {
+        logger.warn("Missing FrontCore dev jar in ../mercfrontcore/build/libs. Build FrontCore first so FrontCore-Cosmetics can compile against its addon API.")
+    }
+
     // Example mod dependency with JEI
     // The JEI API is declared for compile time use, while the full JEI artifact is used at runtime
     // compileOnly "mezz.jei:jei-${mc_version}-common-api:${jei_version}"

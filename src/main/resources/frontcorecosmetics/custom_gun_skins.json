@@ -71,7 +71,7 @@
   },
   "bf:gun_type18_shotgun": {
     "jade": {
-      "texture": "/textures/item/custom/gun_type18_shotgun_jade.png",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_type18_shotgun_jade.png",
       "rarity": "GOLD"
     }
   },
