@@ -12,6 +12,8 @@ repositories {
     mavenLocal()
 }
 
+def frontCoreClassesDir = file("../mercfrontcore/build/classes/java/main")
+def frontCoreResourcesDir = file("../mercfrontcore/build/resources/main")
 def frontCoreApiJar = fileTree("../mercfrontcore/build/libs").matching {
     include "FrontCore-*.jar"
     exclude "FrontCore-*-dev-shadow.jar"
@@ -102,7 +104,12 @@ sourceSets.main.resources { srcDir 'src/generated/resources' }
 
 
 dependencies {
-    if (frontCoreApiJar != null && frontCoreApiJar.exists()) {
+    if (frontCoreClassesDir.exists()) {
+        compileOnly files(frontCoreClassesDir, frontCoreResourcesDir)
+        if (frontCoreApiJar != null && frontCoreApiJar.exists()) {
+            runtimeOnly files(frontCoreApiJar)
+        }
+    } else if (frontCoreApiJar != null && frontCoreApiJar.exists()) {
         compileOnly files(frontCoreApiJar)
         runtimeOnly files(frontCoreApiJar)
     } else {
