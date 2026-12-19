@@ -12,13 +12,10 @@ repositories {
     mavenLocal()
 }
 
-def frontCoreClassesDir = file("../mercfrontcore/build/classes/java/main")
-def frontCoreResourcesDir = file("../mercfrontcore/build/resources/main")
-def frontCoreApiJar = fileTree("../mercfrontcore/build/libs").matching {
-    include "FrontCore-*.jar"
-    exclude "FrontCore-*-dev-shadow.jar"
-    exclude "FrontCore-*-release.jar"
-}.files.sort { left, right -> left.name <=> right.name }.find { true }
+def frontCoreJarName = project.findProperty("frontcore_jar")?.toString()
+def blockFrontJarName = project.findProperty("blockfront_jar")?.toString()
+def frontCoreApiJar = frontCoreJarName ? file("libs/${frontCoreJarName}") : null
+def blockFrontJar = blockFrontJarName ? file("libs/${blockFrontJarName}") : null
 
 base {
     archivesName = "FrontCore-Cosmetics"
@@ -104,16 +101,18 @@ sourceSets.main.resources { srcDir 'src/generated/resources' }
 
 
 dependencies {
-    if (frontCoreClassesDir.exists()) {
-        compileOnly files(frontCoreClassesDir, frontCoreResourcesDir)
-        if (frontCoreApiJar != null && frontCoreApiJar.exists()) {
-            runtimeOnly files(frontCoreApiJar)
-        }
-    } else if (frontCoreApiJar != null && frontCoreApiJar.exists()) {
+    if (frontCoreApiJar != null && frontCoreApiJar.exists()) {
         compileOnly files(frontCoreApiJar)
         runtimeOnly files(frontCoreApiJar)
     } else {
-        logger.warn("Missing FrontCore dev jar in ../mercfrontcore/build/libs. Build FrontCore first so FrontCore-Cosmetics can compile against its addon API.")
+        logger.warn("Missing FrontCore release jar. Put the file configured by frontcore_jar in ./libs.")
+    }
+
+    if (blockFrontJar != null && blockFrontJar.exists()) {
+        compileOnly files(blockFrontJar)
+        runtimeOnly files(blockFrontJar)
+    } else {
+        logger.warn("Missing BlockFront jar. Put the file configured by blockfront_jar in ./libs.")
     }
 
     // Example mod dependency with JEI

@@ -3,15 +3,20 @@
   "minVersion": "0.8",
   "package": "TomerDev.frontcore_cosmetics.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [
-  ],
+  "mixins": [],
   "client": [
-    "client.MinecraftScreenScaleMixin"
+    "client.MinecraftScreenScaleMixin",
+    "client.ItemStackHoverNameDisplayMixin",
+    "client.OwnedGunSkinSelectScreenMixin",
+    "client.OwnedGunSkinsScreenMixin"
   ],
   "injectors": {
     "defaultRequire": 1
   },
   "overwrites": {
     "requireAnnotations": true
+  },
+  "mixinextras": {
+    "minVersion": "0.5.0"
   }
 }

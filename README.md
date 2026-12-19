@@ -17,6 +17,34 @@ Current documented release target:
 - `FrontCore 2.0.3`
 - `BlockFront 0.8.0.8b`
 
+## Development setup
+
+This project uses normal project-local Gradle file dependencies. Place matching `FrontCore` and `BlockFront` jars in the `libs/` directory:
+
+```text
+libs/
+├── BlockFront-1.21.1-0.8.0.8b-RELEASE.jar
+└── FrontCore-2.0.4-0.8.0.8b-release.jar
+```
+
+The exact filenames are configured in `gradle.properties`:
+
+```properties
+frontcore_jar=FrontCore-2.0.4-0.8.0.8b-release.jar
+blockfront_jar=BlockFront-1.21.1-0.8.0.8b-RELEASE.jar
+```
+
+Use the production-remapped `FrontCore-*-release.jar`, not a `-dev-shadow` jar or FrontCore's raw `build/classes` output. Both jars are required for development runs because FrontCore itself depends on BlockFront.
+
+Dependency jars are not committed to this repository. After placing them in `libs/`, verify the setup with:
+
+```bash
+./gradlew build
+./gradlew runClient
+```
+
+When updating BlockFront, update both jars together and change both `gradle.properties` filenames to match.
+
 ## Current Features
 
 ### Kill Card Frames
