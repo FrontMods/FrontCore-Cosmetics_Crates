@@ -1,15 +1,35 @@
 {
   "bf:gun_ak74": {
+    "iced": {
+      "displayName": "Iced",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_ak74_iced.png",
+      "rarity": "OBSIDIAN"
+    },
     "holy": {
       "displayName": "Holy",
       "texture": "frontcorecosmetics:textures/item/custom/gun_ak74_holy.png",
-      "rarity": "OBSIDIAN"
+      "rarity": "GOLD"
+    },
+    "mahogany": {
+      "displayName": "Mahogany",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_ak74_mahogany.png",
+      "rarity": "IRON"
+    },
+    "Black": {
+      "displayName": "Black",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_ak74_black.png",
+      "rarity": "COAL"
+    },
+    "used": {
+      "displayName": "Used",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_ak74_used.png",
+      "rarity": "COAL"
     }
   },
-  "bf:gun_bazooka": {
-    "desert_wrap": {
-      "displayName": "Desert Wrap",
-      "texture": "frontcorecosmetics:textures/item/custom/gun_bazooka.png",
+  "bf:gun_bar": {
+    "double_skull": {
+      "displayName": "Double Skull",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_bar_doubleskull.png",
       "rarity": "OBSIDIAN"
     }
   },
@@ -17,14 +37,14 @@
     "unicorno": {
       "displayName": "Unicorno",
       "texture": "frontcorecosmetics:textures/item/custom/gun_breda_safat_unicorno.png",
-      "rarity": "OBSIDIAN"
+      "rarity": "IRON"
     }
   },
   "bf:gun_browning_a5": {
     "old_timer": {
       "displayName": "Old Timer",
       "texture": "frontcorecosmetics:textures/item/custom/gun_browning_a5_oldtimer.png",
-      "rarity": "OBSIDIAN"
+      "rarity": "LAPIS"
     }
   },
   "bf:gun_colt": {
@@ -35,14 +55,31 @@
     }
   },
   "bf:gun_de_lisle_carbine": {
-    "golden_grapevine": {
-      "displayName": "Golden Grapevine",
-      "texture": "frontcorecosmetics:textures/item/custom/gun_de_lisle_carbine_grapegold.png",
-      "rarity": "OBSIDIAN"
-    },
     "grapevine": {
       "displayName": "Grapevine",
       "texture": "frontcorecosmetics:textures/item/custom/gun_de_lisle_carbine_grape.png",
+      "rarity": "LAPIS"
+    },
+    "golden_grapevine": {
+      "displayName": "Golden Grapevine",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_de_lisle_carbine_grapegold.png",
+      "rarity": "LAPIS"
+    },
+    "zeus": {
+      "displayName": "Zeus",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_de_lisle_carbine_zeus.png",
+      "rarity": "OBSIDIAN"
+    }
+  },
+  "bf:gun_fg42": {
+    "n7_valiant": {
+      "displayName": "N7 Valiant",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_fg42_n7_valiant.png",
+      "rarity": "LAPIS"
+    },
+    "purple_vanquisher": {
+      "displayName": "Purple Vanquisher",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_fg_42_purple_vanquisher.png",
       "rarity": "OBSIDIAN"
     }
   },
@@ -53,18 +90,35 @@
       "rarity": "OBSIDIAN"
     }
   },
+  "bf:gun_gewehr_43": {
+    "used": {
+      "displayName": "Used",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_gewehr_43_used.png",
+      "rarity": "COAL"
+    }
+  },
   "bf:gun_kar98k": {
     "sailor": {
       "displayName": "Sailor",
       "texture": "frontcorecosmetics:textures/item/custom/gun_kar98k_sailor.png",
       "rarity": "OBSIDIAN"
+    },
+    "schotland": {
+      "displayName": "Schotland",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_kar98k_schotland.png",
+      "rarity": "IRON"
+    },
+    "used": {
+      "displayName": "Used",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_kar98_used.png",
+      "rarity": "COAL"
     }
   },
   "bf:gun_kbk_wz_29": {
-    "violet_weave": {
-      "displayName": "Violet Weave",
-      "texture": "frontcorecosmetics:textures/item/custom/gun_kbk_wz_29.png",
-      "rarity": "OBSIDIAN"
+    "skocja": {
+      "displayName": "Skocja",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_kbk_wz_29_skocja.png",
+      "rarity": "IRON"
     },
     "printstream": {
       "displayName": "Printstream",
@@ -76,13 +130,18 @@
     "sea_dog": {
       "displayName": "Sea Dog",
       "texture": "frontcorecosmetics:textures/item/custom/gun_lee_enfield_mk1_seadog.png",
-      "rarity": "OBSIDIAN"
+      "rarity": "LAPIS"
     }
   },
   "bf:gun_lewisgun": {
     "grapevine": {
       "displayName": "Grapevine",
       "texture": "frontcorecosmetics:textures/item/custom/gun_lewisgun_grapevine.png",
+      "rarity": "OBSIDIAN"
+    },
+    "olymp": {
+      "displayName": "Olymp",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_lewisgun_olymp.png",
       "rarity": "OBSIDIAN"
     }
   },
@@ -102,7 +161,21 @@
     "hoheit": {
       "displayName": "Hoheit",
       "texture": "frontcorecosmetics:textures/item/custom/gun_m712_hoheit.png",
-      "rarity": "OBSIDIAN"
+      "rarity": "DIAMOND"
+    }
+  },
+  "bf:gun_mg34": {
+    "used": {
+      "displayName": "Used",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_mg34_used.png",
+      "rarity": "COAL"
+    }
+  },
+  "bf:gun_mg42": {
+    "used": {
+      "displayName": "Used",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_mg42_used.png",
+      "rarity": "COAL"
     }
   },
   "bf:gun_modele_1892_revolver": {
@@ -124,12 +197,29 @@
       "displayName": "Nerfed",
       "texture": "frontcorecosmetics:textures/item/custom/gun_mp40_nerfed.png",
       "rarity": "OBSIDIAN"
+    },
+    "used": {
+      "displayName": "Used",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_mp40_used.png",
+      "rarity": "COAL"
     }
   },
   "bf:gun_mp41": {
     "sturm": {
       "displayName": "Sturm",
       "texture": "frontcorecosmetics:textures/item/custom/gun_mp41_sturm.png",
+      "rarity": "OBSIDIAN"
+    },
+    "used": {
+      "displayName": "Used",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_mp41_used.png",
+      "rarity": "COAL"
+    }
+  },
+  "bf:gun_walther_p38": {
+    "nacht": {
+      "displayName": "Nacht",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_p38_nacht.png",
       "rarity": "OBSIDIAN"
     }
   },
@@ -140,25 +230,51 @@
       "rarity": "OBSIDIAN"
     }
   },
+  "bf:gun_stg44": {
+    "beschlagen": {
+      "displayName": "Beschlagen",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_stg44_beschlagen.png",
+      "rarity": "LAPIS"
+    },
+    "used": {
+      "displayName": "Used",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_stg44_used.png",
+      "rarity": "COAL"
+    }
+  },
   "bf:gun_type18_shotgun": {
     "jade": {
       "displayName": "Jade",
       "texture": "frontcorecosmetics:textures/item/custom/gun_type18_shotgun_jade.png",
-      "rarity": "OBSIDIAN"
+      "rarity": "GOLD"
     }
   },
-  "bf:gun_walther_p38": {
-    "moonlit": {
-      "displayName": "Moonlit",
-      "texture": "frontcorecosmetics:textures/item/custom/gun_p38_mond.png",
-      "rarity": "OBSIDIAN"
+  "bf:gun_welrod": {
+    "gold_grape": {
+      "displayName": "Gold Grape",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_welrod_goldgrape.png",
+      "rarity": "GOLD"
     }
   },
   "bf:gun_winchester_1895": {
-    "old_timer": {
-      "displayName": "Old Timer",
-      "texture": "frontcorecosmetics:textures/item/custom/gun_winchester_1895_oldtimer.png",
+    "old_times": {
+      "displayName": "Old Times",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_winchester_1895_oldtimes.png",
+      "rarity": "LAPIS"
+    }
+  },
+  "bf:gun_wz_35": {
+    "charred": {
+      "displayName": "Charred",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_wz_charred.png",
       "rarity": "OBSIDIAN"
+    }
+  },
+  "bf:gun_melon_cannon": {
+    "green": {
+      "displayName": "Green",
+      "texture": "frontcorecosmetics:textures/item/custom/gun_melon_cannon_green.png",
+      "rarity": "IRON"
     }
   },
   "bf:melee_item_knife_fairbairn_sykes": {
@@ -166,6 +282,18 @@
       "displayName": "Royal",
       "texture": "frontcorecosmetics:textures/item/custom/melee_item_knife_fairbairn_sykes_royal.png",
       "rarity": "OBSIDIAN"
+    }
+  },
+  "bf:radio": {
+    "royal": {
+      "displayName": "Royal",
+      "texture": "frontcorecosmetics:textures/item/custom/radio_royal.png",
+      "rarity": "GOLD"
+    },
+    "silver": {
+      "displayName": "Silver",
+      "texture": "frontcorecosmetics:textures/item/custom/radio_silver.png",
+      "rarity": "LAPIS"
     }
   }
 }

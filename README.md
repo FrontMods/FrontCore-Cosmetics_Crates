@@ -68,7 +68,7 @@ Example:
 {
   "starter_bronze": {
     "displayName": "Starter Bronze",
-    "texture": "frontcorecosmetics:textures/gui/killcard_frames/starter_bronze.png",
+    "texture": "frontcorecosmetics:textures/gui/killcard_frames/bronze_frame.png",
     "width": 400,
     "height": 86,
     "rarity": "IRON"

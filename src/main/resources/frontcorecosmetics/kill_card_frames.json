@@ -1,9 +1,86 @@
 {
-  "starter_bronze": {
-    "displayName": "Starter Bronze",
-    "texture": "frontcorecosmetics:textures/gui/killcard_frames/starter_bronze.png",
+  "bronze_frame": {
+    "displayName": "Bronze Frame",
+    "texture": "frontcorecosmetics:textures/gui/killcard_frames/bronze_frame.png",
     "width": 400,
     "height": 86,
     "rarity": "IRON"
+  },
+  "gold_frame": {
+    "displayName": "Gold Frame",
+    "texture": "frontcorecosmetics:textures/gui/killcard_frames/gold_frame.png",
+    "width": 400,
+    "height": 86,
+    "rarity": "GOLD"
+  },
+  "iron_frame": {
+    "displayName": "Iron Frame",
+    "texture": "frontcorecosmetics:textures/gui/killcard_frames/iron_frame.png",
+    "width": 400,
+    "height": 86,
+    "rarity": "IRON"
+  },
+  "ice_frame": {
+    "displayName": "Ice Frame",
+    "texture": "frontcorecosmetics:textures/gui/killcard_frames/ice_frame.png",
+    "width": 400,
+    "height": 86,
+    "rarity": "LAPIS"
+  },
+  "emerald_frame": {
+    "displayName": "Emerald Frame",
+    "texture": "frontcorecosmetics:textures/gui/killcard_frames/emerald_frame.png",
+    "width": 400,
+    "height": 86,
+    "rarity": "LAPIS"
+  },
+  "ruby_frame": {
+    "displayName": "Ruby Frame",
+    "texture": "frontcorecosmetics:textures/gui/killcard_frames/ruby_frame.png",
+    "width": 400,
+    "height": 86,
+    "rarity": "DIAMOND"
+  },
+  "violet_frame": {
+    "displayName": "Violet Frame",
+    "texture": "frontcorecosmetics:textures/gui/killcard_frames/violet_frame.png",
+    "width": 400,
+    "height": 86,
+    "rarity": "LAPIS"
+  },
+  "ivory_frame": {
+    "displayName": "Ivory Frame",
+    "texture": "frontcorecosmetics:textures/gui/killcard_frames/ivory_frame.png",
+    "width": 400,
+    "height": 86,
+    "rarity": "GOLD"
+  },
+  "obsidian_frame": {
+    "displayName": "Obsidian Frame",
+    "texture": "frontcorecosmetics:textures/gui/killcard_frames/obsidian_frame.png",
+    "width": 400,
+    "height": 86,
+    "rarity": "OBSIDIAN"
+  },
+  "copper_frame": {
+    "displayName": "Copper Frame",
+    "texture": "frontcorecosmetics:textures/gui/killcard_frames/copper_frame.png",
+    "width": 400,
+    "height": 86,
+    "rarity": "IRON"
+  },
+  "moss_frame": {
+    "displayName": "Moss Frame",
+    "texture": "frontcorecosmetics:textures/gui/killcard_frames/moss_frame.png",
+    "width": 400,
+    "height": 86,
+    "rarity": "IRON"
+  },
+  "navy_frame": {
+    "displayName": "Navy Frame",
+    "texture": "frontcorecosmetics:textures/gui/killcard_frames/navy_frame.png",
+    "width": 400,
+    "height": 86,
+    "rarity": "DIAMOND"
   }
 }
